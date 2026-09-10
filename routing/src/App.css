@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ef;
+    color: #263238;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: #263238;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #b0bec5;
+}
+
+/* General page content */
+.page {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Input section */
+.getname {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.getname h1 {
+    margin: 10px 0;
+}
+
+.getname input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+/* Products */
+.product-list {
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.product-item span {
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    padding: 8px 15px;
+    margin: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #546e7a;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #37474f;
+}
+
+.display-data {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.display-data h1 {
+    margin: 10px 0;
+}
